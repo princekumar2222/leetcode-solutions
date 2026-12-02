@@ -1,4 +1,4 @@
-// 5 ms | 77.2 MB
+// 5 ms | 76.9 MB
 
  class Solution {
     public int maxArea(int[] height) {
