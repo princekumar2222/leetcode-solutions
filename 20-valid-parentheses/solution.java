@@ -1,25 +1,17 @@
-// 4 ms | 42.8 MB
+// 3 ms | 43 MB
 class Solution {
     public boolean isValid(String s) {
-        Stack<Character>st=new Stack<>();
+        Stack<Character> st=new Stack<>();
         for(char ch:s.toCharArray()){
-            if(!st.isEmpty()&& pair(st.peek(),ch)){
-                st.pop();
-
-            }
-            else{
-                st.push(ch);
-
-            }
-
+            if(ch=='('|| ch=='{'|| ch=='[')st.push(ch);
+            else if(st.isEmpty())return false;
+            else if(ch==']' && st.peek()!='[')return false;
+            else if(ch=='}' && st.peek()!='{') return false;
+            else if(ch==')'&& st.peek()!='(')return false;
+            else st.pop();
         }
         return st.isEmpty();
 
-    }
-    public boolean pair(char ch1,char ch2){
-        return (ch1=='('&& ch2==')')||
-               (ch1=='{'&& ch2=='}')||
-               (ch1=='['&& ch2==']');
 
     }
 }
