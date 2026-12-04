@@ -2,7 +2,7 @@
 My LeetCode solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 60 (Easy: 30, Medium: 29, Hard: 1)
+Solved: 61 (Easy: 31, Medium: 29, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -46,6 +46,7 @@ Solved: 60 (Easy: 30, Medium: 29, Hard: 1)
 | 21 | [Merge Two Sorted Lists](21-merge-two-sorted-lists/) | Easy | 2026-12-04 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-04 |
 | 2884 | [Modify Columns](2884-modify-columns/) | Easy | 2026-12-04 |
+| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-04 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/) | Easy | 2026-12-04 |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium | 2026-12-04 |
 | 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-12-04 |
@@ -65,5 +66,5 @@ Solved: 60 (Easy: 30, Medium: 29, Hard: 1)
 | 3289 | [The Two Sneaky Numbers of Digitville](3289-the-two-sneaky-numbers-of-digitville/) | Easy | 2026-12-04 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-04 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-04 |
-| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-04 |
+| 387 | [First Unique Character in a String](387-first-unique-character-in-a-string/) | Easy | 2026-12-04 |
 <!-- LEETHUB:TABLE:END -->
